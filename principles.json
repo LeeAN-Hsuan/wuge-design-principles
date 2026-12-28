@@ -3,8 +3,8 @@
     "en": "Wuge Studio",
     "zh": "物格設計"
   },
-  "version": "0.1.0",
-  "updated": "2026-10-20",
+  "version": "0.1.3",
+  "updated": "2026-12-28",
   "license": "CC BY 4.0",
   "cite_as": "Wuge Studio, <id>, <url>",
   "principles": [
@@ -34,7 +34,7 @@
       },
       "evidence": "practice",
       "origin": "tri-fold brochure review, 2026-10",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-01",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-01",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-01.md?via=github"
     },
     {
@@ -46,12 +46,12 @@
         "zh": "整齊是底線，不是設計"
       },
       "rule": {
-        "en": "A layout that is merely aligned is unfinished. Every first round must include at least one direction pushed too far. Never fill a page with equal-sized card grids.",
-        "zh": "只做到對齊的版面還沒完成。第一輪至少要有一個方向推過頭；禁止整頁等大卡片網格。"
+        "en": "A layout that is merely aligned is unfinished. Every first round must include at least one direction pushed too far. Never fill a page with equal-sized card grids. This applies to any page meant to sell or persuade, in any medium, web pages included.",
+        "zh": "只做到對齊的版面還沒完成。第一輪至少要有一個方向推過頭；禁止整頁等大卡片網格。凡是給人看、要賣東西或說服人的頁面都適用，不分媒材，網頁也一樣。"
       },
       "why": {
-        "en": "Four separate first drafts were rejected for being too safe: 'looks like an old flyer', 'too obedient', 'like someone who just learned layout software'.",
-        "zh": "四份獨立的第一版都因太安全被退：「像舊 DM」「太乖」「像剛學會排版軟體的人做的」。"
+        "en": "Five separate first drafts were rejected for being too safe: 'looks like an old flyer', 'too obedient', 'like someone who just learned layout software', and, for a one-page product web page built from five equal cards in a narrow column, 'it reads like an information summary, not a shop'.",
+        "zh": "五份獨立的第一版都因太安全被退：「像舊 DM」「太乖」「像剛學會排版軟體的人做的」，以及一頁式商品網頁（窄欄＋五張等大卡片）的「像資訊整理，沒有賣場的設計視覺」。"
       },
       "do": {
         "en": "Deliver one stable option and one tension option side by side (see WG-08).",
@@ -62,8 +62,8 @@
         "zh": "預設用等大卡片網格構圖。"
       },
       "evidence": "practice",
-      "origin": "four brochure / menu reviews, 2026-10",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-02",
+      "origin": "four brochure / menu reviews and one product web page review, 2026-10～11",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-02",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-02.md?via=github"
     },
     {
@@ -92,7 +92,7 @@
       },
       "evidence": "practice",
       "origin": "reference wall selection, 2026-10-05",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-03",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-03",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-03.md?via=github"
     },
     {
@@ -121,7 +121,7 @@
       },
       "evidence": "practice",
       "origin": "object-alignment proof sheet review, 2026-10-05",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-04",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-04",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-04.md?via=github"
     },
     {
@@ -150,7 +150,7 @@
       },
       "evidence": "practice",
       "origin": "exhibition brochure v5, 2026-10",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-05",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-05",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-05.md?via=github"
     },
     {
@@ -179,7 +179,7 @@
       },
       "evidence": "practice",
       "origin": "designer tri-fold review, 2026-10-05",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-06",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-06",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-06.md?via=github"
     },
     {
@@ -208,7 +208,7 @@
       },
       "evidence": "practice",
       "origin": "designer tri-fold review, 2026-10-05",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-07",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-07",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-07.md?via=github"
     },
     {
@@ -224,8 +224,8 @@
         "zh": "提案成對給：一個穩、一個冒險。自己察覺的副作用要說出來讓對方選，不要默默修掉，對方可能正好喜歡。"
       },
       "why": {
-        "en": "In a practice brand the client picked the more daring logo in four of four rounds (recommendation hit rate 3/9), then picked the stable option for the card and brochure. Preference is not one-directional.",
-        "zh": "練習品牌中，logo 四輪都選了比推薦更大膽的（推薦命中 3/9）；名片與 DM 卻選了穩的。偏好不是單向的。"
+        "en": "In a practice brand the client picked the more daring logo in four of four rounds (recommendation hit rate 3/9), then picked the stable option for the card and brochure. Preference is not one-directional. In a later logo case, round two, the hit rate was 0/2: the three options the client circled were the three the agent had marked as collisions and wanted to drop (see WG-19).",
+        "zh": "練習品牌中，logo 四輪都選了比推薦更大膽的（推薦命中 3/9）；名片與 DM 卻選了穩的。偏好不是單向的。之後另一個 logo 案的第二輪，推薦命中 0/2，客戶圈的三款正是 agent 判為撞臉想刪的三款（見 WG-19）。"
       },
       "do": {
         "en": "Track your recommendation hit rate per project.",
@@ -237,7 +237,7 @@
       },
       "evidence": "practice",
       "origin": "practice brand FoxDance, 2026-10-05",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-08",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-08",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-08.md?via=github"
     },
     {
@@ -266,7 +266,7 @@
       },
       "evidence": "practice",
       "origin": "logo case round 5, 2026-10-13",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-09",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-09",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-09.md?via=github"
     },
     {
@@ -295,7 +295,7 @@
       },
       "evidence": "practice",
       "origin": "logo reference decomposition, 2026-10",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-10",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-10",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-10.md?via=github"
     },
     {
@@ -324,7 +324,7 @@
       },
       "evidence": "practice",
       "origin": "logo case round 6, 2026-10-13",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-11",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-11",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-11.md?via=github"
     },
     {
@@ -353,7 +353,7 @@
       },
       "evidence": "practice",
       "origin": "logo case round 9, 2026-10-13",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-12",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-12",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-12.md?via=github"
     },
     {
@@ -382,7 +382,7 @@
       },
       "evidence": "medium",
       "origin": "Vignelli Canon; AT&T; IBM",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-13",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-13",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-13.md?via=github"
     },
     {
@@ -411,7 +411,7 @@
       },
       "evidence": "practice",
       "origin": "logo case round 6, 2026-09",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-14",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-14",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-14.md?via=github"
     },
     {
@@ -440,7 +440,7 @@
       },
       "evidence": "strong",
       "origin": "van Grinsven & Das 2016; Bajaj & Bond 2018; Luffarelli et al. 2019; Jiang et al. 2016; Hagtvedt 2011",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-15",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-15",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-15.md?via=github"
     },
     {
@@ -469,7 +469,7 @@
       },
       "evidence": "practice",
       "origin": "logo reference decomposition, 2026-10",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-16",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-16",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-16.md?via=github"
     },
     {
@@ -485,8 +485,8 @@
         "zh": "給 agent：發散草圖交給生圖模型、挑選交給人；選中後拆解結構、重建成乾淨向量、用程式驗收。不要用參數幾何直接畫概念草圖。"
       },
       "why": {
-        "en": "Twenty-three rounds of parametric sketching never reached the target quality; the split workflow did.",
-        "zh": "參數幾何畫草圖 23 輪都沒達到水準；分工後才達到。"
+        "en": "Twenty-three rounds of parametric sketching never reached the target quality. After the split, two of the first eight image-model sketches were picked, and one was rebuilt and delivered. Chosen is not impressed (see WG-21).",
+        "zh": "參數幾何畫草圖 23 輪都沒達到水準。分工後，生圖模型的第一批 8 張就有 2 張被選中，其中 1 張重建後交付。選中不等於驚艷（見 WG-21）。"
       },
       "do": {
         "en": "Keep the original sketch's character during rebuild.",
@@ -498,7 +498,7 @@
       },
       "evidence": "practice",
       "origin": "logo workflow decision, 2026-10-14",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-17",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-17",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-17.md?via=github"
     },
     {
@@ -527,8 +527,95 @@
       },
       "evidence": "practice",
       "origin": "design service model discussion, 2026-10-05",
-      "url": "https://www.wuge-studio.workers.dev/principles.html?via=github#WG-18",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-18",
       "md": "https://www.wuge-studio.workers.dev/principles/WG-18.md?via=github"
+    },
+    {
+      "id": "WG-19",
+      "slug": "collision-means-one-owner",
+      "domain": "logo",
+      "title": {
+        "en": "A collision is one specific owned mark, not a generic resemblance",
+        "zh": "撞臉是撞到一個有主的品牌，不是像某種東西"
+      },
+      "rule": {
+        "en": "In a look-alike check, reject a mark only when it reads as one single, specific, owned brand (a four-colour window, a red square wordmark, a seal stamp). Generic shape associations (pinwheel, letter, fish, laptop) are listed for the client but never deducted, and never used to drop an option. Several competing readings mean no single collision; count that as a plus.",
+        "zh": "撞臉自檢只擋「單一、明確、有主的品牌」（四色窗、紅方字標、印章）。泛形狀聯想（風車、字母、魚、筆電）照寫給客戶看，但不扣分，也不拿來刪款。一個形同時有好幾種讀法，代表沒有單一撞臉，算加分。"
+      },
+      "why": {
+        "en": "In a ten-option logo round, the three options the agent marked as collisions (a pinwheel, a laptop, a letter F) were exactly the three the client circled; recommendation hit rate fell to 0/2. The client's reasons: the centred accent 'pulls the eye inward from four sides', a small corner stroke 'completes the whole', and the shape 'reads as a fish, an arrow or a paper corner, so the meaning stays open'.",
+        "zh": "一輪十款 logo，agent 判為撞臉的三款（風車、筆電、字母 F）正好就是客戶圈選的三款，推薦命中 0/2。客戶的理由：中間的強調色「有一種四方視覺集中的感覺」、右下角一小段「讓整體更完整」、那個形「像魚、箭頭、紙張的一角，意象可以很多元」。"
+      },
+      "do": {
+        "en": "For each option write 'possible readings' and 'collides with: <brand> / none' as two separate lines.",
+        "zh": "每款分兩行寫：「可能的讀法」與「撞到：<品牌>／無」。"
+      },
+      "dont": {
+        "en": "Strike an option because it reminds you of a common object or letter.",
+        "zh": "因為讓你想到某個常見物件或字母，就把那款刪掉或扣分。"
+      },
+      "evidence": "practice",
+      "origin": "own-brand logo case, round 2, 2026-11",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-19",
+      "md": "https://www.wuge-studio.workers.dev/principles/WG-19.md?via=github"
+    },
+    {
+      "id": "WG-20",
+      "slug": "no-defect-no-refinement",
+      "domain": "logo",
+      "title": {
+        "en": "No named defect, no refinement",
+        "zh": "說不出缺陷，就不精修"
+      },
+      "rule": {
+        "en": "After a chosen sketch has been rebuilt faithfully, change it only to fix a defect you can name and point to. Proportion studies and module snapping are offered as options, not applied by default. Problems that appear only at small sizes are solved with a separate small-size cut; the master artwork stays untouched.",
+        "zh": "選中的草圖忠實重建後，只有說得出、指得出來的缺陷才動它。比例研究、模數對齊只當選項給，不預設套用。只在小尺寸才出現的問題，另做一份小尺寸專用版解決，主圖不動。"
+      },
+      "why": {
+        "en": "Twice in the same case the client chose the untouched original over the agent's refinement: a stroke-width study (agent recommended 30 for legibility at 16 px; client kept the original 25), then module alignment and optical correction (client chose 'deliver as is').",
+        "zh": "同一個案子裡客戶兩次都選原作、不要 agent 的精修：筆寬研究（agent 為了 16px 好讀推 30，客戶留原作 25），之後的模數對齊與光學修正（客戶選「直接交付」）。"
+      },
+      "do": {
+        "en": "Show the refined version next to the original and recommend the original unless you can name the defect it fixes.",
+        "zh": "精修版跟原作並排給，除非說得出它修掉哪個缺陷，否則推薦原作。"
+      },
+      "dont": {
+        "en": "Thicken or snap the master artwork to fix a favicon-size problem.",
+        "zh": "為了 favicon 尺寸的問題去加粗或對齊主圖。"
+      },
+      "evidence": "practice",
+      "origin": "own-brand logo case, delivery, 2026-11",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-20",
+      "md": "https://www.wuge-studio.workers.dev/principles/WG-20.md?via=github"
+    },
+    {
+      "id": "WG-21",
+      "slug": "chosen-is-not-impressed",
+      "domain": "process",
+      "title": {
+        "en": "Chosen is not impressed",
+        "zh": "選中不等於驚艷"
+      },
+      "rule": {
+        "en": "Record two separate results for every delivery: 'approved' and 'impressed'. Approval only means it was the best of what you showed. Never cite an approved or delivered piece as proof that the work is top-tier; only the person who approved it saying so counts.",
+        "zh": "每次交付分開記兩個結果：「定案」與「驚艷」。定案只代表它是你給的選項裡最好的一個。不要拿定案或交付當成作品達到頂尖的證據，要拍板的人自己說出來才算。"
+      },
+      "why": {
+        "en": "Looking back on an own-brand logo that took about 40 rounds, the studio's owner said it had been approved without ever really impressing them. Their current view is that the logo is where AI finds it hardest to reach the top level in design work, and that a success would probably be picked out of a large number of attempts. This is one person's judgement of one case, not a measurement.",
+        "zh": "工作室的擁有者回顧一個畫了約 40 輪的自有品牌 logo，說它雖然定案了，卻沒有真的讓人驚艷。擁有者目前的看法是：logo 是設計工作裡 AI 最難做到頂尖水準的地方，就算達成，可能也是大量產生後挑出來的。這是一個人對一個案子的判斷，不是量測結果。"
+      },
+      "do": {
+        "en": "After approval, ask one more question: 'Does it impress you, or is it just the best of these?' Log the answer next to the approval.",
+        "zh": "定案後多問一句：「這款有驚艷到你，還是只是這幾款裡最好的？」把答案記在定案旁邊。"
+      },
+      "dont": {
+        "en": "Tell the client that AI is good at drawing logos because the last one was accepted.",
+        "zh": "因為上一個 logo 被接受了，就對客戶說 AI 很會畫 logo。"
+      },
+      "evidence": "practice",
+      "origin": "owner's reflection on an own-brand logo case, 2026-12",
+      "url": "https://www.wuge-studio.workers.dev/principles?via=github#WG-21",
+      "md": "https://www.wuge-studio.workers.dev/principles/WG-21.md?via=github"
     }
   ]
 }
